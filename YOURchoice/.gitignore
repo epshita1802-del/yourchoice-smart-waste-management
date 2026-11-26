@@ -1,0 +1,30 @@
+# Dependencies and builds
+node_modules/
+dist/
+build/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+.venv/
+venv/
+*.pyc
+.ipynb_checkpoints/
+
+# AI artifacts (large files, don't commit)
+*.h5
+*.pt
+*.pkl
+ai/**/data/
+
+# Logs
+logs/
+*.log
+
+# OS and editor
+.DS_Store
+Thumbs.db
